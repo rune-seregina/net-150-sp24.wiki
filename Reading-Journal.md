@@ -1,5 +1,7 @@
 # Chapter 1
 ### key terms
+* IANA (internet assigned numbers authority)- the agency that assigns IP addresses to computer networks
+* NIC (network interface card)- the electronic hardware used to interface a computer to a network
 
 ### levels of networks
 * local area network  
@@ -27,4 +29,13 @@ _defined as a "carrier sense multiple access with collision detection protocol f
 * computer "listens" for data traffic and is able to avoid collisions if two devices try to broadcast data simultaneously
 * uses a frame format: sends data in "frames" containing headers, the data, and a trailer <br></br> 
 ![image](https://github.com/rune-seregina/net-150/assets/143445394/b96ce4e7-5566-4d04-aa1a-6d53699ba7de) <br></br>
-* * preamble:
+* * preamble: binary sequence used for synchronization 
+* * start frame delimitator: 8bit binary sequence that indicates the start of the frame
+* * source/destination MAC address: unique media access control address
+* * length/type: indication of number of bytes in the data field
+* * data: variable length of data being transferred
+* * pad: brings the number of bytes up to the minimum amount, 64, if necessary
+* * frame check sequence: value used for error detection
+
+## ip addresses
+* 
