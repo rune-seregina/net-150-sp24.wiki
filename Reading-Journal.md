@@ -21,3 +21,10 @@ _a seven-layer model that describes network functions_
 * 3 - network layer - provides routing decisions - IP
 * 2 - data link layer - provides for the flow of data - MAC addresses
 * 1 - physical layer - signals and media - fiber cables
+
+## ethernet
+_defined as a "carrier sense multiple access with collision detection protocol for LAN"
+* computer "listens" for data traffic and is able to avoid collisions if two devices try to broadcast data simultaneously
+* uses a frame format: sends data in "frames" containing headers, the data, and a trailer <br></br> 
+![image](https://github.com/rune-seregina/net-150/assets/143445394/b96ce4e7-5566-4d04-aa1a-6d53699ba7de) <br></br>
+* * preamble:
