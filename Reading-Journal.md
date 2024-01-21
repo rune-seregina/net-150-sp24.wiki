@@ -1,11 +1,11 @@
 # Chapter 1
-### vocab
+## vocab
 * IANA (internet assigned numbers authority)- the agency that assigns IP addresses to computer networks
 * NIC (network interface card)- the electronic hardware used to interface a computer to a network
 * ports- physical I/O interfaces of networking hardware
 * intranet- internal network for file and resource sharing
 
-### levels of networks
+## levels of networks
 * local area network  
 _network of users that share computer resources in a limited area_ <br></br>
 _defined by topology (shape of connected devices) and protocol (set of rules for exchanging information_
@@ -34,7 +34,7 @@ _a seven-layer model that describes network functions_
 * 1 - physical layer - signals and media - fiber cables
 
 ## ethernet
-_defined as a "carrier sense multiple access with collision detection protocol for LAN"
+_defined as a "carrier sense multiple access with collision detection protocol for LAN"_
 * computer "listens" for data traffic and is able to avoid collisions if two devices try to broadcast data simultaneously
 * uses a frame format: sends data in "frames" containing headers, the data, and a trailer <br></br> 
 ![image](https://github.com/rune-seregina/net-150/assets/143445394/b96ce4e7-5566-4d04-aa1a-6d53699ba7de) <br></br>
@@ -46,18 +46,18 @@ _defined as a "carrier sense multiple access with collision detection protocol f
 * * pad: brings the number of bytes up to the minimum amount, 64, if necessary
 * * frame check sequence: value used for error detection
 
-### ip addresses
+## ip addresses
 * network number: portion of ip address that defines an ip packet's source or destination network
 * host number/address: portion of ip address that defines location of a networking device on the network
 * IP internetwork: network that uses IP addressing for identifying networked devices
 
-### wired vs wireless networking 
-#### wired:
+## wired vs wireless networking 
+### wired:
 * * faster network data transfer speeds, lower costs // labor-intensive and expensive
-#### wireless
+### wireless
 * * user mobility, simple installation, no cables // security issues, slower network data transfer speeds
 
-### home network components
+## home network components
 * hub: used to interconnect networking devices, but received data goes through all ports
 * switch: also used for interconnecting networking devices, establishes direct connection from sender to destination without passing traffic to other networking devices
 * network adaptor: see NIC
