@@ -10,11 +10,18 @@
 _network of users that share computer resources in a limited area_ <br></br>
 _defined by topology (shape of connected devices) and protocol (set of rules for exchanging information_
 * enterprise network
+_network used by a large company_ <br></br>
 * campus area network
+_collection of two or more interconnected LANs in a limited geographic area_ <br></br>
 * metropolitan area network
+_network of computers in a metropolitan area_ <br></br>
 * metro ethernet
+_an extension of ethernet beyond internal network infrastructure_ <br></br>
 * personal area network
+_connects electronic devices within a user's immediate area_ <br></br>
+_eg. a user's bluetooth headphones and smartphone_ <br></br>
 * wide area network
+_uses the telecommunication network to interconnect sites that are geographically distributed throughout a region, the country, or the world_ <br></br>
 
 ## the OSI model
 _a seven-layer model that describes network functions_
