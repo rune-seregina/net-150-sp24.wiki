@@ -1,7 +1,9 @@
 # Chapter 1
-### key terms
+### vocab
 * IANA (internet assigned numbers authority)- the agency that assigns IP addresses to computer networks
 * NIC (network interface card)- the electronic hardware used to interface a computer to a network
+* ports- physical I/O interfaces of networking hardware
+* intranet- internal network for file and resource sharing
 
 ### levels of networks
 * local area network  
@@ -37,5 +39,20 @@ _defined as a "carrier sense multiple access with collision detection protocol f
 * * pad: brings the number of bytes up to the minimum amount, 64, if necessary
 * * frame check sequence: value used for error detection
 
-## ip addresses
-* 
+### ip addresses
+* network number: portion of ip address that defines an ip packet's source or destination network
+* host number/address: portion of ip address that defines location of a networking device on the network
+* IP internetwork: network that uses IP addressing for identifying networked devices
+
+### wired vs wireless networking 
+#### wired:
+* * faster network data transfer speeds, lower costs // labor-intensive and expensive
+#### wireless
+* * user mobility, simple installation, no cables // security issues, slower network data transfer speeds
+
+### home network components
+* hub: used to interconnect networking devices, but received data goes through all ports
+* switch: also used for interconnecting networking devices, establishes direct connection from sender to destination without passing traffic to other networking devices
+* network adaptor: see NIC
+* router: connects LAN to internet (or two other networks)
+* SSID (service set identifier): number that identifies a wireless network
