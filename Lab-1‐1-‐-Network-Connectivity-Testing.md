@@ -35,7 +35,7 @@ There were 13 hops between my machine and google. The names of some routers are 
 1 IP address is assigned to champlain.edu <br></br>
 
 ### Useful commands:
-ipconfig /all- a command to display various information about IP address, adaptors, subnet mask, default gateway, DHCP server, and DNS servers <br></br>
-ping- a command to test whether a specific host is reachable over an IP network <br></br>
-tracert- a command to display a list of hops that data travels through from the machine to a destination IP <br></br>
-nslookup- a command that displays information/records about a specified DNS server 
+* ipconfig /all- a command to display various information about IP address, adaptors, subnet mask, default gateway, DHCP server, and DNS servers 
+* ping- a command to test whether a specific host is reachable over an IP network 
+* tracert- a command to display a list of hops that data travels through from the machine to a destination IP 
+* nslookup- a command that displays information/records about a specified DNS server 
