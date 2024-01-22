@@ -24,7 +24,7 @@ Pinging my classmate was faster than pinging google- with a round trip taking an
 
 ### How many hops were there between you and google? What are the names of the routers? (1 Point) Add screen capture.
 ![image](https://github.com/rune-seregina/net-150/assets/143445394/b5912d8d-57bf-4891-850f-3e0f0f0be32b) <br></br>
-The names of some routers are features in the screen capture while some routers only list their IP address. <br></br>
+There were 13 hops between my machine and google. The names of some routers are features in the screen capture while some routers only list their IP address. <br></br>
 
 ### Answer the following:  Add screen capture. Type bing.com How many IP addresses are assigned to bing.com?
 ![image](https://github.com/rune-seregina/net-150/assets/143445394/be2d25c1-319f-4a39-a0ec-f6fa87aea8de) <br></br>
