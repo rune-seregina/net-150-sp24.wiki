@@ -15,7 +15,7 @@ DNS Servers: 192.168.4.4, 192.168.4.5, 192.168.4.3 <br></br>
 ### To test connectivity, we often use the ping Ping the IPv4 address of your default gateway i.e. ping 192.168.0.1 where 192.168.0.1 is the address you wrote down in 8-3. Take Screenshot of Successful Ping of Default Gateway (0.5 point)
 ![image](https://github.com/rune-seregina/net-150/assets/143445394/a4fa4867-7ea5-4136-8df2-9dc175367050) <br></br>
 
-### Now test connectivity to an outside source. Run the command ping www.google.com. Take Screenshot of Successful Ping of [www.google.comLinks to an external site.](http://www.google.com/)  (0.5 point) 
+### Now test connectivity to an outside source. Run the command ping www.google.com. Take Screenshot of Successful Ping of www.google.com.
 ![image](https://github.com/rune-seregina/net-150/assets/143445394/a3501bd6-4734-42c2-9985-ccd1fea27a58) <br></br>
 
 ### Ping the IP address of the person to your right or left. How are the results different from pinging Google?
