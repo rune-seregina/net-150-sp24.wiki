@@ -7,7 +7,7 @@
 * wifi- protocol & standards for wireless comm (usually at the end of comms, device to access point. 
 * * wireless can be extended (5g hotspot > cell tower))
 * star topology: central device (switch) that all devices connect to
-* * modern enterprise network: star-mesh hybrid
+* * modern enterprise network: star-mesh hybrid <br></br>
 ![images](https://github.com/rune-seregina/net-150/assets/143445394/d67fb45a-9244-4fbc-acb2-4902132a751f) <br></br>
 
 #### Packet tracer- simulation tool
