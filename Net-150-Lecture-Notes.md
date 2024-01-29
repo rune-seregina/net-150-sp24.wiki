@@ -12,6 +12,8 @@
 
 # 1/29/2024 Intro to the OSI Model
 ![OSI-Model-Layers](https://github.com/rune-seregina/net-150/assets/143445394/fe66aed0-c7fc-4428-b5b5-139b74ce736f) <br></br>
+![image](https://github.com/rune-seregina/net-150/assets/143445394/e39cd9a8-39fa-469b-98fb-05e1c14d9a34) <br></br>
+
 * network- what are the source and destination IPs
 * transport- what application is this? what protocol?
 * data link- local network- what particular device does it go to?
@@ -20,7 +22,7 @@
 * help narrow down problems
 * computer programming
 * tech vendors selling new products
-* frame discussions/terminology
+* frame discussions/terminology/provides common language
 * trying to use one protocol to traverse different types of media?? nope
 > * modular: change certain elements for efficiency 
 
