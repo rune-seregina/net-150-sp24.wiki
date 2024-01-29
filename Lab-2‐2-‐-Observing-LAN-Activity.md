@@ -4,6 +4,7 @@ The objective of this lab was to explore the difference and relationship between
 * NIC- Network Interface Card
 * See Lecture Notes 1/29/2024 for more info
 <br></br>
+
 One question that arose during my lab was the MAC address of the device within the LAN and the device outside of the LAN having the same MAC address. While this will be discussed next lecture, I assume this is an observation meant to lead to the conclusion that MAC addresses are only used within the LAN so the default gateway is the MAC address used to reach the final destination of the IP address.
 
 ### Capture a "ping" to the default gateway
