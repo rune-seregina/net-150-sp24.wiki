@@ -15,3 +15,12 @@
 * network- what are the source and destination IPs
 * transport- what application is this? what protocol?
 * data link- local network- what particular device does it go to?
+
+### Why does it matter?
+* help narrow down problems
+* computer programming
+* tech vendors selling new products
+* frame discussions/terminology
+* trying to use one protocol to traverse different types of media?? nope
+> * modular: change certain elements for efficiency 
+
