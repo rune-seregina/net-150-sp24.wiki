@@ -26,3 +26,9 @@
 * trying to use one protocol to traverse different types of media?? nope
 > * modular: change certain elements for efficiency 
 
+## MAC Address
+* every device that connects to the internet is given a unique 48-bit identifier on its network interface
+* OUI- organization unique identifier
+* physical address but no network location - used in conjunction with IP addresses
+
+
