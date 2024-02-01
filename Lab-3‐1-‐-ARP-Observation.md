@@ -16,6 +16,8 @@ Having issues with the "arp -d" command, I used "sudo su" to gain elevated prive
 
 ### Deliverable 6.  This is important.  What do you see in the ARP request and reply? Can you discern the MAC address for the google DNS server or not?  Can you explain what happened?
 ![image](https://github.com/rune-seregina/net-150/assets/143445394/61016da0-c867-43ce-bddd-36740adbaeaf) <br></br>
+The ARP packet shows the resolution that is the same as the default gateway. <br></br>
+
 Since google's DNS server is not on the LAN, the switch does not know the MAC address! It just goes to through the default gateway's MAC address and goes outside of the LAN to its destination.
 
 
