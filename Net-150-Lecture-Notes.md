@@ -34,5 +34,11 @@
 # 2/1/2024
 * LAN - layer 2 communication (MAC address to MAC address/NIC to NIC)
 > * as opposed to the 2nd definition of a network of a literal local area
-
+* hubs (layer 1) - less sophisticated than switches, just sends packets to all ports 
+* switches (layer 2) - can parse packets for source/destination MAC addresses and build a CAM/MAC/Lookup table
+> * called flooding when it acts as a hub (doesnt know source MAC address, goes to all ports)
+## ARP
+* PC1 wants to know PC3s MAC but only knows IP
+> * send out broadcast: who has [IP]
+> * PC3 will reply with source and destination MAC
 
