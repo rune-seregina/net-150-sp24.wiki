@@ -37,6 +37,7 @@
 * hubs (layer 1) - less sophisticated than switches, just sends packets to all ports 
 * switches (layer 2) - can parse packets for source/destination MAC addresses and build a CAM/MAC/Lookup table
 > * called flooding when it acts as a hub (doesnt know source MAC address, goes to all ports)
+* threats on the LAN: attacker and victim need to be on same network (MAC spoofing/flooding, ARP spoofing/etC)
 ## ARP
 * PC1 wants to know PC3s MAC but only knows IP
 > * send out broadcast: who has [IP]
