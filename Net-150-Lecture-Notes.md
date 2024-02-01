@@ -29,6 +29,10 @@
 ## MAC Address
 * every device that connects to the internet is given a unique 48-bit identifier on its network interface
 * OUI- organization unique identifier
-* physical address but no network location - used in conjunction with IP addresses
+* physical address but no network location - used in conjunction with IP addresses (which exist on the OS)
+
+# 2/1/2024
+* LAN - layer 2 communication (MAC address to MAC address/NIC to NIC)
+> * as opposed to the 2nd definition of a network of a literal local area
 
 
