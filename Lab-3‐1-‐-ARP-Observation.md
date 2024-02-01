@@ -1,5 +1,6 @@
 ### What was this lab's objective?
 This lab was meant to gets some hands-on access to demonstrate how ARP works, specifically within Linux (kali). Using WireShark, I observed as my own and other devices on the LAN's ping packets used ARP to broadcast and resolve MAC addresses. <br></br>
+
 Having issues with the "arp -d" command, I used "sudo su" to gain elevated priveleges and used "ip -s -s neighbor flush all" to clear my arp cache. In Windows, arp -a should show the arp cache and arp -d should clear it.
 
 ### Deliverable 1: Find the ARP broadcast that your computer used to find the gateway's MAC address. Provide a screenshot that shows the source and destination MAC address of this broadcast.
