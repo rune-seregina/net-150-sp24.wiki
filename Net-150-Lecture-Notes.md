@@ -43,3 +43,6 @@
 > * send out broadcast: who has [IP]
 > * PC3 will reply with source and destination MAC
 
+# 2/8/2024 - ARP and LAN Review
+* Router- 2 interfaces; ISP --> internet
+* each hop, header changes system to system for source and destination logical addresses
