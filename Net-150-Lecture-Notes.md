@@ -43,6 +43,15 @@
 > * send out broadcast: who has [IP]
 > * PC3 will reply with source and destination MAC
 
-# 2/8/2024 - ARP and LAN Review
+# 2/8/2024 - ARP and LAN Review, routing
 * Router- 2 interfaces; ISP --> internet
 * each hop, header changes system to system for source and destination logical addresses
+
+* no routing? every packet must go to every system
+* broadcasts domains will not cross a router
+* routing table: network, mask, next hop, interface
+* * direct connect: automatically added to table
+* * static: manually typed into router config (does not scale well)
+* * dynamic: use protocols so that routers can send routing information to their neighbors
+* router needs to know: how to get to the ISP
+* default route/gateway of last resort... destination network not in table? send it to ISP
