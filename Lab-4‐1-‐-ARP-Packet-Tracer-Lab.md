@@ -1,3 +1,6 @@
+### What was this lab's objective?
+In this lab, I set up a basic LAN using Cisco's packet tracer and gained familiarity with the basic tools and procedures within the program such as assigning IP addresses, viewing MAC addresses, connecting devices, viewing the switch table, and using ARP and ICMP. 
+
 Packet Tracer basics:
 Deleting components, assigning IP addresses
 ![image](https://github.com/rune-seregina/net-150/assets/143445394/0f9a0d46-77a8-467f-ac8c-d1c626738aca)
