@@ -1,3 +1,5 @@
+Packet Tracer basics:
+Deleting components, assigning IP addresses
 ![image](https://github.com/rune-seregina/net-150/assets/143445394/0f9a0d46-77a8-467f-ac8c-d1c626738aca)
 ### What is the MAC address of the ethernet adapter on PC0?
 001.C7C5.0B34
