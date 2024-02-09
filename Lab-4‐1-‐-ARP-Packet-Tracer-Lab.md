@@ -1,8 +1,9 @@
 ### What was this lab's objective?
 In this lab, I set up a basic LAN using Cisco's packet tracer and gained familiarity with the basic tools and procedures within the program such as assigning IP addresses, viewing MAC addresses, connecting devices, viewing the switch table, and using ARP and ICMP. 
 
-Packet Tracer basics:
-Deleting components, assigning IP addresses
+**Packet Tracer basics:** <br></br>
+Deleting components: On the upper toolbar on the left side, choose the X symbol, delete component, and switch back to cursor <br></br>
+Assigning IP addresses
 ![image](https://github.com/rune-seregina/net-150/assets/143445394/0f9a0d46-77a8-467f-ac8c-d1c626738aca)
 ### What is the MAC address of the ethernet adapter on PC0?
 001.C7C5.0B34
