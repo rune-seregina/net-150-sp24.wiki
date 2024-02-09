@@ -3,7 +3,9 @@ In this lab, I set up a basic LAN using Cisco's packet tracer and gained familia
 
 **Packet Tracer basics:** <br></br>
 Deleting components: On the upper toolbar on the left side, choose the X symbol, delete component, and switch back to cursor <br></br>
-Assigning IP addresses
+Assigning IP addresses: select device > Config > FastEthernet0 > enter IP <br></br>
+Access switch CLI: switch > CLI > type "enable" for admin mode > (if "config", type exit for basic admin mode) <br></br>
+
 ![image](https://github.com/rune-seregina/net-150/assets/143445394/0f9a0d46-77a8-467f-ac8c-d1c626738aca)
 ### What is the MAC address of the ethernet adapter on PC0?
 001.C7C5.0B34
@@ -15,7 +17,6 @@ There are no IP addresses assigned yet.
 ![image](https://github.com/rune-seregina/net-150/assets/143445394/277f653a-2c97-474a-a0c0-6213a39e3797) <br></br>
 After assigned IP addresses, still no entries
 ### Review the table format for Mac Address and Port
-_**Switch --> CLI --> enable for switch admin access**_ <br></br>
 ![image](https://github.com/rune-seregina/net-150/assets/143445394/c4c8ffce-333d-4a03-b5d3-94706c61572f)
 ### Screenshot showing successful ping between PC0 and PC3:
 ![image](https://github.com/rune-seregina/net-150/assets/143445394/8709fd02-d9c4-4a90-b019-dff7424c2a6e)
