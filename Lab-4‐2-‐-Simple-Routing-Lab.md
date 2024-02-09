@@ -1,12 +1,19 @@
-How do you set the gateway address on a workstation in Packet Tracer? <br></br>
-How do you set the IP and subnet mask on different interfaces of a multilayer switch? <br></br>
-How do you enter simulation mode in Packet Tracer? <br></br>
-How do you set which types of packets you want to see in Simulation Mode? <br></br>
+### What was this lab's objective?
+In this lab, I experimented with default gateways and setting IP addresses on different interfaces of a multilayer switch to understand (some of) the importance and application of routing. 
 
+#### How do you set the gateway address on a workstation in Packet Tracer? <br></br>
+Select device > Config > Settings > enter address within "Gateway"
+#### How do you set the IP and subnet mask on different interfaces of a multilayer switch? <br></br>
+Select switch > Config > FastEthernet0/x > input address under IP Configuration
+#### How do you enter simulation mode in Packet Tracer? <br></br>
+Click "Simulation" (bottom right corner) > Show all/none > Edit filters > Choose protocol 
+#### How do you set which types of packets you want to see in Simulation Mode? <br></br>
+See above
+
+### SUBMIT screenshots of a successful ping between PC0 and PC1 (2 points) and a successful ping between PC0 and PC2 (2 points)
 ![image](https://github.com/rune-seregina/net-150/assets/143445394/83cb9cc4-6421-403f-b478-c6432aa9d070)
-![image](https://github.com/rune-seregina/net-150/assets/143445394/e3233276-d829-4469-b3e8-74631dc32353)
-![image](https://github.com/rune-seregina/net-150/assets/143445394/50f0137b-6b48-4585-b02c-66187e97425f)
-![image](https://github.com/rune-seregina/net-150/assets/143445394/b7e995c9-1859-42b9-b699-a23e82f2e7ec)
-![image](https://github.com/rune-seregina/net-150/assets/143445394/6bc32f9b-e549-40e4-b381-965be5e9bbac)
+### What is the Source and Destination MAC address of the packet as it arrives at the switch? (1 point) SCREEN CAPTURE
+![image](https://github.com/rune-seregina/net-150/assets/143445394/1d8b9dc1-3d14-40db-8bc9-c9dd68c84c57)
+![image](https://github.com/rune-seregina/net-150/assets/143445394/a6a71cc2-536a-411e-831d-26b081a8d6fd)
 
 
