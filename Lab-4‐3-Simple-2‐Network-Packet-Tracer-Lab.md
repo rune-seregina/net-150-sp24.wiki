@@ -1,6 +1,6 @@
 ### What was this lab's objective?
 In this lab, I expanded of my knowledge on Layer 2 packet transmissions to apply a new understanding of Layer 3 packet transmissions using a simulation of two different connected LANs and connecting devices from across a router. 
-### Notes:
+### Packet Tracer Notes:
 Turn Router Ports On: In Config > Interface > Port Status Checkbox <br></br>
 Save Router Config: Router > Config (Settings) > Save button next to NVRAM
 ### Submit: screenshot of successful ping (2 Points)
