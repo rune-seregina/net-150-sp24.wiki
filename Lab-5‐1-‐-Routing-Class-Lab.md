@@ -1,12 +1,12 @@
 ### What was this lab's objective?
 In this lab, I practiced setting up routers, switches, and general network configurations on my own. Then, I observed how packets moved through my network using a sniffer.
 ### Packet Tracer Notes
-* Router: 192.168.X.x --> X is different per interface
-* PCs ---> on the same network (port), 192.168.X.x is the default gateway ---> x is unique for each device
-* Router --> PC : crossover cable
-
-* Sniffer: In end devices
-* goes between 2 devices (2 ports) to capture packets going between them
+-Router: 192.168.X.x --> X is different per interface <br></br>
+-PCs ---> on the same network (port), 192.168.X.x is the default gateway ---> x is unique for each device<br></br>
+-Router --> PC : crossover cable<br></br>
+<br></br>
+-Sniffer: In end devices<br></br>
+-goes between 2 devices (2 ports) to capture packets going between them
 
 ### 1. Deliverable 1: Build the below network in Packet Tracer. Screen Capture of networks (1 points)
 ![image](https://github.com/rune-seregina/net-150/assets/143445394/83276663-58a4-444d-bf3e-30a78af2dfa4)
