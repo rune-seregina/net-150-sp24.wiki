@@ -1,7 +1,7 @@
 ### What was this lab's objective?
 In the pre-lab lecture, I learned the basic uses and controls within Packet Tracer. I then deployed the learned knowledge within the program using two basic exercises, one to set up connected devices to two routers and another exercise to test my connectivity by pinging one PC using another PC.
 
-### Basic Lecture Notes:
+### Packet Tracer Notes:
 * configure cisco routers & switches using drag & drop interface
 * * easy to correct mistakes
 * * practice with equipment you dont have access to (eg expensive equipment)
