@@ -1,7 +1,7 @@
 ### What was this lab's objective?
 In this lab, I set up a basic LAN using Cisco's packet tracer and gained familiarity with the basic tools and procedures within the program such as assigning IP addresses, viewing MAC addresses, connecting devices, viewing the switch table, and using ARP and ICMP. 
 
-#### **Packet Tracer basics:** <br></br>
+### **Packet Tracer Notes** <br></br>
 **Deleting components:** On the upper toolbar on the left side, choose the X symbol, delete component, and switch back to cursor <br></br>
 **Assigning IP addresses:** select device > Config > FastEthernet0 > enter IP <br></br>
 **Access switch CLI:** switch > CLI > type "enable" for admin mode > (if "config", type exit for basic admin mode) <br></br>
