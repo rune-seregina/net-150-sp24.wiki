@@ -1,6 +1,12 @@
 ### What was this lab's objective?
 In the pre-lab, I installed a Windows 10 machine as well as creating a new Kali machine using an ISO image file onto my VMware workstation. Then, I used cmd to collect information about my machine including my IPv4 address, subnet mask, and default gateway, and used commands such as ping, tracert, and nslookup to test and observe connectivity.
 
+### Useful commands:
+* ipconfig /all- a command to display various information about IP address, adaptors, subnet mask, default gateway, DHCP server, and DNS servers 
+* ping- a command to test whether a specific host is reachable over an IP network 
+* tracert- a command to display a list of hops that data travels through from the machine to a destination IP 
+* nslookup- a command that displays information/records about a specified DNS server 
+
 ### Fill in the following information for your Ethernet Adapter  (1 Point): Add screen capture 
 IPv4 Address: 192.168.3.28 <br></br>
 Subnet Mask: 255.255.255.0 <br></br>
@@ -34,8 +40,3 @@ There were 13 hops between my machine and google. The names of some routers are 
 ![image](https://github.com/rune-seregina/net-150/assets/143445394/cf5881b7-3c1f-42f2-bd94-f46ff53cfd98) <br></br>
 1 IP address is assigned to champlain.edu <br></br>
 
-### Useful commands:
-* ipconfig /all- a command to display various information about IP address, adaptors, subnet mask, default gateway, DHCP server, and DNS servers 
-* ping- a command to test whether a specific host is reachable over an IP network 
-* tracert- a command to display a list of hops that data travels through from the machine to a destination IP 
-* nslookup- a command that displays information/records about a specified DNS server 
