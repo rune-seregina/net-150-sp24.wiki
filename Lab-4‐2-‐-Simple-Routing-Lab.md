@@ -1,13 +1,13 @@
 ### What was this lab's objective?
 In this lab, I experimented with default gateways and setting IP addresses on different interfaces of a multilayer switch to understand (some of) the importance and application of routing. 
 
-#### How do you set the gateway address on a workstation in Packet Tracer? <br></br>
+### How do you set the gateway address on a workstation in Packet Tracer? <br></br>
 Select device > Config > Settings > enter address within "Gateway"
-#### How do you set the IP and subnet mask on different interfaces of a multilayer switch? <br></br>
+### How do you set the IP and subnet mask on different interfaces of a multilayer switch? <br></br>
 Select switch > Config > FastEthernet0/x > input address under IP Configuration
-#### How do you enter simulation mode in Packet Tracer? <br></br>
+### How do you enter simulation mode in Packet Tracer? <br></br>
 Click "Simulation" (bottom right corner) > Show all/none > Edit filters > Choose protocol 
-#### How do you set which types of packets you want to see in Simulation Mode? <br></br>
+### How do you set which types of packets you want to see in Simulation Mode? <br></br>
 See above
 
 ### SUBMIT screenshots of a successful ping between PC0 and PC1 (2 points) and a successful ping between PC0 and PC2 (2 points)
