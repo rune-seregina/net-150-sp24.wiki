@@ -55,3 +55,8 @@
 * * dynamic: use protocols so that routers can send routing information to their neighbors
 * router needs to know: how to get to the ISP
 * default route/gateway of last resort... destination network not in table? send it to ISP
+
+# 2/19/2024 - Routing overview
+* router : each port has a MAC address and can be assigned an IP address
+* ex: router has an interface/address in both Network1 and Network2 and can pass traffic between them
+* even if two routers have a connecting network: each router is only aware of networks it is directly connected to
