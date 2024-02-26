@@ -60,3 +60,27 @@
 * router : each port has a MAC address and can be assigned an IP address
 * ex: router has an interface/address in both Network1 and Network2 and can pass traffic between them
 * even if two routers have a connecting network: each router is only aware of networks it is directly connected to
+
+# 2/26/2024 - Subnetting
+* CIDR notation -
+* 10.24.36.8/8 > subnet mask? > 255.0.0.0 (11111111.00000000.00000000.00000000)
+* 10.24.36.2/12 > subnet mask? > 255.240.0.0
+* 10.25.36.2/23 > subnet mask? > 255.255.254.0 // how many hosts on network? 9 bits > 2^9 = 512 - 2 = 510
+* 10.24.36.2 | 255.255.244.0 > prefix mask? > /19
+* 10.24.36.2 | 255.255.255.192 > prefix mask? > /26
+* Champlain college: 216.93.144.0/20
+![image](https://github.com/rune-seregina/net-150/assets/143445394/0d9b2114-695d-471d-a623-b441a3236402) <br></br>
+* All 0s in a host ID = the network itself (cannot be assigned to a host)
+* All 1s in a host ID (.255) = broadcast (cannot be assigned to a host)
+* Reserved ranges: 127.0.0.0/8 = loopback, 169.254.0.0/16 = link-local host only, 224.0.0.0/4 = multicast
+***
+* subnetting example:
+* University assigned 153.104.0.0/16 
+* West campus: 500 users ... subnet /23 
+* Central campus: 1000 users ... subnet /22
+* East campus: 500 users ... subnet /23
+* Wireless: 1600 users ... subnet /21 > 153.104.8.0 (1101 1000 0000 1/000 0000 0000 = 11 host bits, 2046 usable IPs from 153.104.8.1 to 153.104.15.254)
+* based on this table: 
+![image](https://github.com/rune-seregina/net-150/assets/143445394/ab7a745e-4403-469f-a62b-4253ca8be3e8) <br></br>
+
+
