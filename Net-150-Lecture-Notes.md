@@ -8,11 +8,11 @@
 * * wireless can be extended (5g hotspot > cell tower))
 * star topology: central device (switch) that all devices connect to
 * * modern enterprise network: star-mesh hybrid <br></br>
-![images](https://github.com/rune-seregina/net-150/assets/143445394/d67fb45a-9244-4fbc-acb2-4902132a751f) <br></br>
+![images](https://github.com/rune-Seregina/net-150/assets/143445394/d67fb45a-9244-4fbc-acb2-4902132a751f) <br></br>
 
 # 1/29/2024 Intro to the OSI Model
-![OSI-Model-Layers](https://github.com/rune-seregina/net-150/assets/143445394/fe66aed0-c7fc-4428-b5b5-139b74ce736f) <br></br>
-![image](https://github.com/rune-seregina/net-150/assets/143445394/e39cd9a8-39fa-469b-98fb-05e1c14d9a34) <br></br>
+![OSI-Model-Layers](https://github.com/rune-Seregina/net-150/assets/143445394/fe66aed0-c7fc-4428-b5b5-139b74ce736f) <br></br>
+![image](https://github.com/rune-Seregina/net-150/assets/143445394/e39cd9a8-39fa-469b-98fb-05e1c14d9a34) <br></br>
 
 * network- what are the source and destination IPs
 * transport- what application is this? what protocol?
@@ -69,7 +69,7 @@
 * 10.24.36.2 | 255.255.244.0 > prefix mask? > /19
 * 10.24.36.2 | 255.255.255.192 > prefix mask? > /26
 * Champlain college: 216.93.144.0/20
-![image](https://github.com/rune-seregina/net-150/assets/143445394/0d9b2114-695d-471d-a623-b441a3236402) <br></br>
+![image](https://github.com/rune-Seregina/net-150/assets/143445394/0d9b2114-695d-471d-a623-b441a3236402) <br></br>
 * All 0s in a host ID = the network itself (cannot be assigned to a host)
 * All 1s in a host ID (.255) = broadcast (cannot be assigned to a host)
 * Reserved ranges: 127.0.0.0/8 = loopback, 169.254.0.0/16 = link-local host only, 224.0.0.0/4 = multicast
@@ -81,6 +81,20 @@
 * East campus: 500 users ... subnet /23
 * Wireless: 1600 users ... subnet /21 > 153.104.8.0 (1101 1000 0000 1/000 0000 0000 = 11 host bits, 2046 usable IPs from 153.104.8.1 to 153.104.15.254)
 * based on this table: 
-![image](https://github.com/rune-seregina/net-150/assets/143445394/ab7a745e-4403-469f-a62b-4253ca8be3e8) <br></br>
+![image](https://github.com/rune-Seregina/net-150/assets/143445394/ab7a745e-4403-469f-a62b-4253ca8be3e8) <br></br>
+
+# 3/18/2024 Routers
+![image](https://github.com/rune-seregina/net-150/assets/143445394/f74f225c-12fa-4d0e-a5b2-e3cdbca73939) <br></br>
+![image](https://github.com/rune-seregina/net-150/assets/143445394/24a62a54-a127-42f4-99be-cdc442b4fa5c) <br></br>
+![image](https://github.com/rune-seregina/net-150/assets/143445394/dcf5b4aa-e047-4339-9e7f-12607a75755f) <br></br>
+![image](https://github.com/rune-seregina/net-150/assets/143445394/8576af89-4926-4bf3-bbf2-893f601021ea) <br></br>
+
+
+* Router tables need:
+* * network address
+* * subnet mask
+* * next hop
+* * interface
+![image](https://github.com/rune-seregina/net-150/assets/143445394/ea6a2944-aee3-4025-92de-b5c773f8264d)
 
 
