@@ -1,10 +1,9 @@
 ### Notes:
 * static routes: manually entered lists of IP addresses for forwarding data traffic
 * routing tables can be obtained using **netstat -r**
-* command structure for ip route: Router(config)#ip route <destination> <subnet mask> <next hop>
 * options > preferences > always show port labels in logical workspace
 * Use text and ellipses to label networks and router ports for clarity
-* Use CLI to make static routes ("exit" any existing directories, or "enable" "configure terminal"), use "ip route <destination> <subnet mask> <next hop>"
+* Use CLI to make static routes ("exit" any existing directories, or "enable" "configure terminal"), use "ip route (destination) (subnet mask) (next hop)" (destination is the network ip , next hop is the router network ip)
 
 ### 1. Label all networks with NET ID
 ### 2. Label router ports with IP addresses.
