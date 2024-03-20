@@ -9,18 +9,18 @@
 ### 1. Label all networks with NET ID
 ### 2. Label router ports with IP addresses.
 ### 4. All PCS need correct IP addresses.
-![image](https://github.com/rune-seregina/net-150/assets/143445394/d45140ea-8807-4312-abfc-a71750e1f122)
+![image](https://github.com/rune-Seregina/net-150/assets/143445394/d45140ea-8807-4312-abfc-a71750e1f122)
 ### 3. Add static routes to all routers.
 * Router 1: <br></br>
-![image](https://github.com/rune-seregina/net-150/assets/143445394/313dcfe5-7f53-46d4-b7fb-c7245eac0cd9)
+![image](https://github.com/rune-Seregina/net-150/assets/143445394/313dcfe5-7f53-46d4-b7fb-c7245eac0cd9)
 * Router 2:<br></br>
-![image](https://github.com/rune-seregina/net-150/assets/143445394/a44bd19d-634b-4988-856b-143792b5d7ec)
+![image](https://github.com/rune-Seregina/net-150/assets/143445394/a44bd19d-634b-4988-856b-143792b5d7ec)
 * Router 3: <br></br>
-![image](https://github.com/rune-seregina/net-150/assets/143445394/f171b430-d355-415c-97c4-97adaf6d6ba4)
+![image](https://github.com/rune-Seregina/net-150/assets/143445394/f171b430-d355-415c-97c4-97adaf6d6ba4)
 ### 5. Test Machine need to be able to ping all PCS in each network.
-![image](https://github.com/rune-seregina/net-150/assets/143445394/c25263d9-b640-4ac1-a7bb-45a0607014b6) <br></br>
-![image](https://github.com/rune-seregina/net-150/assets/143445394/72a32715-2c75-434e-a08c-13ed9d748f71) <br></br>
-![image](https://github.com/rune-seregina/net-150/assets/143445394/4f639ac2-eb34-458d-966f-7e118af257c6)
+![image](https://github.com/rune-Seregina/net-150/assets/143445394/c25263d9-b640-4ac1-a7bb-45a0607014b6) <br></br>
+![image](https://github.com/rune-Seregina/net-150/assets/143445394/72a32715-2c75-434e-a08c-13ed9d748f71) <br></br>
+![image](https://github.com/rune-Seregina/net-150/assets/143445394/4f639ac2-eb34-458d-966f-7e118af257c6)
 ### 6. Complete the below IP Table.
-![image](https://github.com/rune-seregina/net-150/assets/143445394/0ceb7344-6c67-439a-8d5b-21ac4b5c6ec6)
+![image](https://github.com/rune-Seregina/net-150/assets/143445394/0ceb7344-6c67-439a-8d5b-21ac4b5c6ec6)
 
