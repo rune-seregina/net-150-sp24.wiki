@@ -1,3 +1,5 @@
+### What was this lab's objective?
+I practiced setting up connected networks using routers and static routing protocols in Packet Tracer. This involved setting up 4 networks as well as 2 router networks which let me gain understanding of router ports and how they can be connected. Then, after configuring all the IPs and default gateways, I used the routers' command lines to set up the necessary static routes for traffic to be able to cross between all the networks.
 ### Notes:
 * static routes: manually entered lists of IP addresses for forwarding data traffic
 * routing tables can be obtained using **netstat -r**
