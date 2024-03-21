@@ -84,10 +84,10 @@
 ![image](https://github.com/rune-Seregina/net-150/assets/143445394/ab7a745e-4403-469f-a62b-4253ca8be3e8) <br></br>
 
 # 3/18/2024 Routers
-![image](https://github.com/rune-seregina/net-150/assets/143445394/f74f225c-12fa-4d0e-a5b2-e3cdbca73939) <br></br>
-![image](https://github.com/rune-seregina/net-150/assets/143445394/24a62a54-a127-42f4-99be-cdc442b4fa5c) <br></br>
-![image](https://github.com/rune-seregina/net-150/assets/143445394/dcf5b4aa-e047-4339-9e7f-12607a75755f) <br></br>
-![image](https://github.com/rune-seregina/net-150/assets/143445394/8576af89-4926-4bf3-bbf2-893f601021ea) <br></br>
+![image](https://github.com/rune-Seregina/net-150/assets/143445394/f74f225c-12fa-4d0e-a5b2-e3cdbca73939) <br></br>
+![image](https://github.com/rune-Seregina/net-150/assets/143445394/24a62a54-a127-42f4-99be-cdc442b4fa5c) <br></br>
+![image](https://github.com/rune-Seregina/net-150/assets/143445394/dcf5b4aa-e047-4339-9e7f-12607a75755f) <br></br>
+![image](https://github.com/rune-Seregina/net-150/assets/143445394/8576af89-4926-4bf3-bbf2-893f601021ea) <br></br>
 
 
 * Router tables need:
@@ -95,6 +95,26 @@
 * * subnet mask
 * * next hop
 * * interface
-![image](https://github.com/rune-seregina/net-150/assets/143445394/ea6a2944-aee3-4025-92de-b5c773f8264d)
+![image](https://github.com/rune-Seregina/net-150/assets/143445394/ea6a2944-aee3-4025-92de-b5c773f8264d)
 
+# 03/21/2024 Cisco IOS
+* basically one big config file; two versions
+* * startup-config (latest version that was saved)
+* * runnig-config (current version running in memory, all changes made since last save)
 
+* command modes
+* * user EXEC mode: basic monitoring and status commands
+* * * router>
+* * privileged EXEC mode: admin access (like root)
+* * * router#
+* * * enable or en
+* * global config mode: device-wide config settings
+* * * router(config)#
+* * * configure terminal or config t 
+* * interface config mode" configure interface setings
+* * * router(config-if)#
+* * * interface ethernet 0
+
+* "do" will run a command even if you aren't at the right privilege level
+* ex. "do show run"
+* remove smth > "no"
