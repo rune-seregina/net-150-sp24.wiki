@@ -129,10 +129,13 @@
 * * * why? scaling, hierarchy, administrative boundary, policy
 
 * Dynamic IGP:
-* distance vector (ex. RIPv2
+* distance vector (ex. RIPv2)
 * routers send out broadcasts/multicasts with their routing table (every 30-60 seconds)
 * other routers listen + update their tables accordingly
 * preference is based on hops
+
+* Alternative to distance vectors: link state IGP
+* open shortest path first (OSPF is most common)
 
 * On Packet Tracer:
 * global config command: router rip (enables rip)
