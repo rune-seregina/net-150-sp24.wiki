@@ -118,3 +118,23 @@
 * "do" will run a command even if you aren't at the right privilege level
 * ex. "do show run"
 * remove smth > "no"
+
+# 03/25/2024 Dynamic Routes
+* automatic creation of routing tables
+* RIP: router information protocol
+* * IGP: the process running on routers within an organizations network
+* * * interior gateway protocol (RIPv2, OSPF, ISIS)
+* * EGP: the process running between routers bordering directly connected ISP networks (between organizations)
+* * * exterior gateway protocol (BGP)
+* * * why? scaling, hierarchy, administrative boundary, policy
+
+* Dynamic IGP:
+* distance vector (ex. RIPv2
+* routers send out broadcasts/multicasts with their routing table (every 30-60 seconds)
+* other routers listen + update their tables accordingly
+* preference is based on hops
+
+* On Packet Tracer:
+* global config command: router rip (enables rip)
+* command: version 2 (enables RIPv2)
+* use 1 or more network commands to identify connected networks: network 192.168.0.0 etc
