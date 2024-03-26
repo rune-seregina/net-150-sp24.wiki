@@ -5,7 +5,7 @@ Building on top of knowledge of static routes, I learned one of the protocols fo
 * command: version 2 (enables RIPv2)
 * use 1 or more network commands to identify connected networks: network 192.168.0.0 etc
 * exit > exit > "show ip route" to show routing table
-
+<br></br>
 * See: Troubleshooting RIP in Lab 7.1
 * For general troubleshooting, use simulation mode to view packets to see where things go wrong
 ### Show IP Route:
