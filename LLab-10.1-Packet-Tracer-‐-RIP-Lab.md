@@ -1,3 +1,10 @@
+### What was this labs objective?
+Building on top of knowledge of static routes, I learned one of the protocols for dynamic routing and how to set it up in Cisco's packet tracer, namely RIPv2. 
+### RIPv2 on Packet Tracer:
+* global config command: router rip (enables rip)
+* command: version 2 (enables RIPv2)
+* use 1 or more network commands to identify connected networks: network 192.168.0.0 etc
+* exit > exit > "show ip route" to show routing table
 ### Show IP Route:
 #### Router 2:
 ![image](https://github.com/rune-Seregina/net-150/assets/143445394/d16d52ce-7eed-470f-a8b5-79b050d5343e) 
