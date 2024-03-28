@@ -1,5 +1,5 @@
 ### What was this lab's objective?
-In this lab, I used my knowledge of Cisco's simulation tool, packet tracer, and applied it to real hardware devices by configuring a CISCO router using Putty. This involved switching between modes
+In this lab, I used my knowledge of Cisco's simulation tool, packet tracer, and applied it to real hardware devices by configuring a CISCO router using Putty. This involved switching between modes, changing and saving configuration settings, and configuring a specific interface. 
 
 #### How to use Putty to connect to a Cisco device
 * Find COM # for USB Serial Port in Device Manager > Open putty.exe > Connection type Serial + COM # 
