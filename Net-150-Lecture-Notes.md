@@ -141,3 +141,13 @@
 * global config command: router rip (enables rip)
 * command: version 2 (enables RIPv2)
 * use 1 or more network commands to identify connected networks: network 192.168.0.0 etc
+
+# 04/01/2024 Intro to VLANs
+* all computers in a building connect to 1+ switches
+* Scenerio: 3 story office building with 3 teams that are spread out across all floors but need their own networks
+* * 3 switches for each floor? a mess
+* * 1 switch per floor with each switch configured to be split into 3 subnets
+* A VLAN: a group of devices on one or more LANs that are configured to communicate as if they were on 1 switch but based on logical instead of physical connections
+* * they define broadcast domains in a layer 2 networks
+* trunk port: a physical connection of 2 switches
+* * can carry multiple VLANs and allows VLANs to span across multiple switches
