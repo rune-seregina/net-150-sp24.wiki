@@ -151,3 +151,6 @@
 * * they define broadcast domains in a layer 2 networks
 * trunk port: a physical connection of 2 switches
 * * can carry multiple VLANs and allows VLANs to span across multiple switches
+
+# 04/04/2024
+* in PuTTY:  switchport mode access vlan 10 > interface range X
