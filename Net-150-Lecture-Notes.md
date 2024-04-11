@@ -152,5 +152,18 @@
 * trunk port: a physical connection of 2 switches
 * * can carry multiple VLANs and allows VLANs to span across multiple switches
 
-# 04/04/2024
-* in PuTTY:  switchport mode access vlan 10 > interface range X
+# 04/11/2024 - Wireless Networking
+* typical computer networking uses twisted pair and fiber optic cables to interconnect LANs (bits move via electrical pulses through cables)
+* benefits of wireless: increased mobility, easier to expand, simpler install, cost effective
+* drawbacks: slower transmission, less secure
+* IEEE 802.11 - wireless LAN standard that defines physical &  medium access control layers (how data moves through the air, addressing and collision avoidance)
+* wireless management protocols
+* authentication
+* association
+* data delivery
+* privacy
+* access points: units that interconnects data from the wireless LAN to the wired network
+* SSID: wifi name, like VLANs for wireless LANS (one access point, multiple networks)
+* Wfi channels operate primarily at 2.4 GHz frequency
+* wifi security: authentication and encryption
+* WPA2 authentication: PSK (password for SSID) or enterprise (ex champ w username + password)
