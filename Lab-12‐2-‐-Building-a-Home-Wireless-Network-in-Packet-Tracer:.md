@@ -1,3 +1,6 @@
+### What was this lab's objective?
+In this lab, I continued using wireless routers and WPA2 in packet tracer to simulate DHCP and a mixed network. 
+
 ### Deliverable 1. Laptop0 and Laptop1 open the command prompt and validate that both are receiving a DHCP address from the router and ICMP is successful to the router. Provide a screenshot of “ipconfig and ping”. 1 Point
 ![image](https://github.com/rune-seregina/net-150/assets/143445394/c78c2ee9-512b-4149-a63f-829a4e4b4d03)
 
