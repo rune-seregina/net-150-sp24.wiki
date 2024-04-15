@@ -167,3 +167,9 @@
 * Wfi channels operate primarily at 2.4 GHz frequency
 * wifi security: authentication and encryption
 * WPA2 authentication: PSK (password for SSID) or enterprise (ex champ w username + password)
+
+# 04/15/2024 DHCP
+* dynamic host configuration protocol
+* assigns and tracks IP addresses on a network
+* DORA: discover, offer, request, acknowledgement
+* factors: how frequently do clients join and leave?
