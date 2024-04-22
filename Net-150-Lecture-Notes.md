@@ -173,3 +173,10 @@
 * assigns and tracks IP addresses on a network
 * DORA: discover, offer, request, acknowledgement
 * factors: how frequently do clients join and leave?
+
+# 4/22/2024 Troubleshooting
+* Steps to diagnosis: gather info, analyze info, eliminate possible causes, formulate hypothesis, test hypothesis, solve problem
+* 6 approaches: top-down approach, bottom-up approach, divide-and-conquer approach, follow-the-path approach, spot-the-differences approach, move-the-problem approach
+* top-down: finding the highest OSI layer that is still working
+* bottom-up: go from the lowest layer up
+* divide-and-conquer: for more complex systems, its helpful to isolate where the problem is and then used another approach
