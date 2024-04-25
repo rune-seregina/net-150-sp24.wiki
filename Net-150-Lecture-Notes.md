@@ -180,3 +180,24 @@
 * top-down: finding the highest OSI layer that is still working
 * bottom-up: go from the lowest layer up
 * divide-and-conquer: for more complex systems, its helpful to isolate where the problem is and then used another approach
+
+# 04/25/2024 Network Defense and Intrusion Prevention
+* attack steps: recon, identify vulnerabilities, exploit
+* OSINT (open-source intelligence) can be used for recon
+* * domain registrations
+* network defenses
+* * access control, firewalls, IDS, IPS
+* router rules can be created (access control lists) that drop certain types of traffic (spoofed addresses, certain protocols)
+* network address translation: use private IP addresses internally that translate to public IPs over the internet
+* * have security benefits: no inbound connections
+* firewalls control traffic in and out of a network
+* * layer 3 rules: IP address rules: which IP addresses are allowed to communicate with certain other IP addresses?
+* * layer 4 rules: allows specific protocols/ports to be allowed or not allowed
+* * layer 7 firewall (new gen): can inspect entire packets, set rules on layers 3&4 PLUS info in data such as URLs, applications (regardless of ports)
+* IDS: monitors network traffic for suspicious patterns and alerts sys admins
+* IPS: same as IPS: can drop/block suspicious traffic
+* * signature-based IPS: looks for known bad activity and blocks traffic
+* * reputation-based IPS: maintains and blocks traffic from a list of "bad" IPs and domain names that is frequently updated
+* * anomaly-based IPs: inspects traffic flows, picks up abnormal activity, blocks misbehaving hosts
+* VPNs: encrypted remote access to prevent packet sniffing
+* secure wireless: authenticated and encrypted wireless network to prevent eavesdropping
