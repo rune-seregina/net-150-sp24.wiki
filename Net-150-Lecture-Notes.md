@@ -81,6 +81,7 @@
 * East campus: 500 users ... subnet /23
 * Wireless: 1600 users ... subnet /21 > 153.104.8.0 (1101 1000 0000 1/000 0000 0000 = 11 host bits, 2046 usable IPs from 153.104.8.1 to 153.104.15.254)
 * based on this table: 
+#### Subnetting Table
 ![image](https://github.com/rune-Seregina/net-150/assets/143445394/ab7a745e-4403-469f-a62b-4253ca8be3e8) <br></br>
 
 # 3/18/2024 Routers
